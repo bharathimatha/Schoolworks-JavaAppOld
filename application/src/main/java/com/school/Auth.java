@@ -35,4 +35,4 @@ public class Auth {
         }
         if (Database.register(u, p, r)) System.out.println("✅ Registered.");
     }
-}}
+}
